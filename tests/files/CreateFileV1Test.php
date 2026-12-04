@@ -35,7 +35,7 @@ final class CreateFileV1Test extends TestCase
         self::assertNull($torrent->v2());
 //        echo export_test_data($torrent->getRawData()['info']);
         self::assertEquals([
-            'created by' => 'Torrent File by Sand Fox https://sandfox.dev/php/torrent-file.html',
+            'created by' => 'arokettu/torrent-file',
             'creation date' => 1_500_000_000,
             'info' => [
                 'length' => 6621359,
@@ -76,7 +76,7 @@ final class CreateFileV1Test extends TestCase
         self::assertEquals('113581f7f4f4a8acd204cd780c0e3f786c044518', $torrent->v1()->getInfoHash());
 //        echo export_test_data($torrent->getRawData()['info']);
         self::assertEquals([
-            'created by' => 'Torrent File by Sand Fox https://sandfox.dev/php/torrent-file.html',
+            'created by' => 'arokettu/torrent-file',
             'creation date' => 1_500_000_000,
             'info' => [
                 'files' => [[
@@ -120,7 +120,7 @@ final class CreateFileV1Test extends TestCase
 //        echo export_test_data($torrent->getRawData()['info']);
         self::assertEquals(
             [
-                'created by' => 'Torrent File by Sand Fox https://sandfox.dev/php/torrent-file.html',
+                'created by' => 'arokettu/torrent-file',
                 'creation date' => 1_500_000_000,
                 'info' => [
                     'files' => [
@@ -188,7 +188,7 @@ final class CreateFileV1Test extends TestCase
 //        echo export_test_data($torrent->getRawData()['info']);
         self::assertEquals(
             [
-                'created by' => 'Torrent File by Sand Fox https://sandfox.dev/php/torrent-file.html',
+                'created by' => 'arokettu/torrent-file',
                 'creation date' => 1_500_000_000,
                 'info' => [
                     'files' => [

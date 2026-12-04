@@ -42,7 +42,7 @@ final class TorrentFile implements BencodeSerializable
     // handle v1 and v2 torrent data
     use TorrentFile\VersionMethods;
 
-    public const CREATED_BY = 'Torrent File by Sand Fox https://sandfox.dev/php/torrent-file.html';
+    public const CREATED_BY = 'arokettu/torrent-file';
 
     private function __construct(DictObject $data)
     {

@@ -46,7 +46,7 @@ final class CreateFileHybridFeaturesTest extends TestCase
 //        echo export_test_data($torrent1->getRawData());
         self::assertEquals(
             [
-                'created by' => 'Torrent File by Sand Fox https://sandfox.dev/php/torrent-file.html',
+                'created by' => 'arokettu/torrent-file',
                 'creation date' => 1_500_000_000,
                 'info' => [
                     'files' => [
@@ -133,7 +133,7 @@ final class CreateFileHybridFeaturesTest extends TestCase
 //        echo export_test_data($torrent1->getRawData());
         self::assertEquals(
             [
-                'created by' => 'Torrent File by Sand Fox https://sandfox.dev/php/torrent-file.html',
+                'created by' => 'arokettu/torrent-file',
                 'creation date' => 1_500_000_000,
                 'info' => [
                     'file tree' => [
